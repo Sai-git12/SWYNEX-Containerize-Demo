@@ -1,0 +1,4 @@
+﻿test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Process 24 records,Processed 24 records,PASS,Console output and output/processed-data.csv
+T02,Missing or empty input,Reject empty CSV,ERROR: Input file is empty,PASS,Container console output
+T03,Constraint violation,Reject negative duration,ERROR: Duration cannot be negative,PASS,Container console output
